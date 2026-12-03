@@ -127,6 +127,7 @@ for(let i=0; i<peliculas.length;i++){
        }else{
          estado.textContent="No disponible"
        }
+       articulo.appendChild(estado);
        
        catalogo.appendChild(articulo);
 }
